@@ -19,7 +19,7 @@ class Armud extends Alma{
     }
 }
 
-class heyva{
+class heyva extends Armud{
 public void show(){
         System.out.println("This is heyva class show");
     }
